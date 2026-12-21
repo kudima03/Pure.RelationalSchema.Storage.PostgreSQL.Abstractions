@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Update `Pure.RelationalSchema.Storage.Abstractions` to `0.1.0-preview.4.3.0`.
+
 ## [0.1.0-preview.0.2.0] — 2026-11-11
 
 ### Added

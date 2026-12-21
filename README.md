@@ -29,7 +29,7 @@ PostgreSQL-specific storage abstractions for the **Pure** relational schema ecos
 
 ## Dependencies
 
-- [`Pure.RelationalSchema.Storage.Abstractions`](https://github.com/kudima03/Pure.RelationalSchema.Storage.Abstractions/tree/0.1.0-preview.4.1.0) — `IStoredSchemaDataSet` and the other storage interfaces
+- [`Pure.RelationalSchema.Storage.Abstractions`](https://github.com/kudima03/Pure.RelationalSchema.Storage.Abstractions/tree/0.1.0-preview.4.3.0) — `IStoredSchemaDataSet` and the other storage interfaces
 
 ## Target Frameworks
 
